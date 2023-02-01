@@ -1,5 +1,20 @@
 Welcome to the BR-6208AC V2 wiki!
 
+## Links
+
+* https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/de/wireless_routers_ac750/br-6208ac_v2/
+* https://www.edimax.com/edimax/download/download/data/edimax/global/download/undefined/for_home/wireless_routers_ac750/br-6208ac_v2
+
+* http://en.techinfodepot.shoutwiki.com/wiki/Edimax_BR-6208AC_v2
+
+* https://openwrt.org/toh/hwdata/edimax/start
+* https://forum.openwrt.org/t/ethernet-issue-on-mt7620-board-after-installing-custom-firmware/129014/11
+* https://github.com/openwrt/openwrt
+
+* https://u-boot.readthedocs.io/
+
+* https://wireless.wiki.kernel.org/en/users/documentation/iw
+
 ## Build manufacturer firmware
 
 ### Get source code
