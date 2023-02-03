@@ -357,5 +357,756 @@ crw-r--r--    1   10, 130 Mar 27 09:52 watchdog
 crw-r--r--    1    1,   5 Mar 27 09:52 zero
 # cat /dev/reset_but 
 1
-# 
+# ls -R /proc/[a-z]*
+/proc/br_igmpProxy  /proc/cpuinfo       /proc/interrupts    /proc/locks         /proc/mtd           /proc/stat          /proc/vmstat
+/proc/br_igmpsnoop  /proc/devices       /proc/iomem         /proc/meminfo       /proc/pagetypeinfo  /proc/timer_list    /proc/zoneinfo
+/proc/br_wanIfx     /proc/diskstats     /proc/ioports       /proc/misc          /proc/partitions    /proc/uptime
+/proc/buddyinfo     /proc/execdomains   /proc/kmsg          /proc/modules       /proc/slabinfo      /proc/version
+/proc/cmdline       /proc/filesystems   /proc/loadavg       /proc/mounts        /proc/softirqs      /proc/vmallocinfo
+
+/proc/bus:
+pci
+
+/proc/bus/pci:
+00       01       devices
+
+/proc/bus/pci/00:
+00.0
+
+/proc/bus/pci/01:
+00.0  00.1
+
+/proc/driver:
+led
+
+/proc/fs:
+nfsd
+
+/proc/fs/nfsd:
+
+/proc/irq:
+0   10  12  14  16  18  2   21  23  25  27  29  30  32  34  36  38  4   41  43  45  47  49  50  52  54  56  58  6   61  63  7   9
+1   11  13  15  17  19  20  22  24  26  28  3   31  33  35  37  39  40  42  44  46  48  5   51  53  55  57  59  60  62  64  8
+
+/proc/irq/0:
+spurious
+
+/proc/irq/1:
+spurious
+
+/proc/irq/10:
+spurious
+
+/proc/irq/11:
+spurious
+
+/proc/irq/12:
+serial    spurious
+
+/proc/irq/12/serial:
+
+/proc/irq/13:
+rai0      spurious
+
+/proc/irq/13/rai0:
+
+/proc/irq/14:
+spurious
+
+/proc/irq/15:
+spurious
+
+/proc/irq/16:
+spurious
+
+/proc/irq/17:
+Ralink_ESW  spurious
+
+/proc/irq/17/Ralink_ESW:
+
+/proc/irq/18:
+spurious
+
+/proc/irq/19:
+spurious
+
+/proc/irq/2:
+spurious
+
+/proc/irq/20:
+spurious
+
+/proc/irq/21:
+spurious
+
+/proc/irq/22:
+spurious
+
+/proc/irq/23:
+spurious
+
+/proc/irq/24:
+spurious
+
+/proc/irq/25:
+spurious
+
+/proc/irq/26:
+spurious
+
+/proc/irq/27:
+spurious
+
+/proc/irq/28:
+spurious
+
+/proc/irq/29:
+spurious
+
+/proc/irq/3:
+eth2      spurious
+
+/proc/irq/3/eth2:
+
+/proc/irq/30:
+spurious
+
+/proc/irq/31:
+spurious
+
+/proc/irq/32:
+spurious
+
+/proc/irq/33:
+rt2880_timer0  spurious
+
+/proc/irq/33/rt2880_timer0:
+
+/proc/irq/34:
+rt2880_timer1  spurious
+
+/proc/irq/34/rt2880_timer1:
+
+/proc/irq/35:
+spurious
+
+/proc/irq/36:
+spurious
+
+/proc/irq/37:
+spurious
+
+/proc/irq/38:
+spurious
+
+/proc/irq/39:
+spurious
+
+/proc/irq/4:
+ra0       spurious
+
+/proc/irq/4/ra0:
+
+/proc/irq/40:
+spurious
+
+/proc/irq/41:
+spurious
+
+/proc/irq/42:
+spurious
+
+/proc/irq/43:
+spurious
+
+/proc/irq/44:
+spurious
+
+/proc/irq/45:
+spurious
+
+/proc/irq/46:
+spurious
+
+/proc/irq/47:
+spurious
+
+/proc/irq/48:
+spurious
+
+/proc/irq/49:
+spurious
+
+/proc/irq/5:
+spurious
+
+/proc/irq/50:
+spurious
+
+/proc/irq/51:
+spurious
+
+/proc/irq/52:
+spurious
+
+/proc/irq/53:
+spurious
+
+/proc/irq/54:
+spurious
+
+/proc/irq/55:
+spurious
+
+/proc/irq/56:
+spurious
+
+/proc/irq/57:
+spurious
+
+/proc/irq/58:
+spurious
+
+/proc/irq/59:
+spurious
+
+/proc/irq/6:
+ralink_gpio  spurious
+
+/proc/irq/6/ralink_gpio:
+
+/proc/irq/60:
+spurious
+
+/proc/irq/61:
+spurious
+
+/proc/irq/62:
+spurious
+
+/proc/irq/63:
+spurious
+
+/proc/irq/64:
+spurious
+
+/proc/irq/7:
+spurious
+
+/proc/irq/8:
+spurious
+
+/proc/irq/9:
+spurious
+
+/proc/mt7620:
+cp0       esw_cnt   gmac      rx_ring   skb_free  tx_ring
+
+/proc/net:
+arp                  ip_mr_vif            netstat              psched               snmp                 unix
+dev                  ip_tables_matches    nf_conntrack         ptype                sockstat             vlan
+dev_mcast            ip_tables_names      nf_conntrack_expect  raw                  softnet_stat         wireless
+igmp                 ip_tables_targets    packet               route                stat
+ip_conntrack         mcfilter             pppoe                rt_cache             tcp
+ip_conntrack_expect  netfilter            pppol2tp             skbmgr_hot_list_len  udp
+ip_mr_cache          netlink              protocols            skbmgr_info          udplite
+
+/proc/net/netfilter:
+nf_log         nf_queue       nfnetlink_log
+
+/proc/net/stat:
+arp_cache     ip_conntrack  nf_conntrack  rt_cache
+
+/proc/net/vlan:
+config  eth2.1  eth2.2
+
+/proc/self:
+auxv           cwd            fd             maps           mounts         oom_adj        personality    statm
+cmdline        environ        fdinfo         mem            mountstats     oom_score      root           status
+comm           exe            limits         mountinfo      net            oom_score_adj  stat           task
+
+/proc/self/fd:
+0  1  2  3  4
+
+/proc/self/fdinfo:
+0  1  2  3  4
+
+/proc/self/net:
+arp                  ip_mr_vif            netstat              psched               snmp                 unix
+dev                  ip_tables_matches    nf_conntrack         ptype                sockstat             vlan
+dev_mcast            ip_tables_names      nf_conntrack_expect  raw                  softnet_stat         wireless
+igmp                 ip_tables_targets    packet               route                stat
+ip_conntrack         mcfilter             pppoe                rt_cache             tcp
+ip_conntrack_expect  netfilter            pppol2tp             skbmgr_hot_list_len  udp
+ip_mr_cache          netlink              protocols            skbmgr_info          udplite
+
+/proc/self/net/netfilter:
+nf_log         nf_queue       nfnetlink_log
+
+/proc/self/net/stat:
+arp_cache     ip_conntrack  nf_conntrack  rt_cache
+
+/proc/self/net/vlan:
+config  eth2.1  eth2.2
+
+/proc/self/task:
+12188
+
+/proc/self/task/12188:
+auxv           cwd            fd             maps           mounts         oom_score_adj  stat
+cmdline        environ        fdinfo         mem            oom_adj        personality    statm
+comm           exe            limits         mountinfo      oom_score      root           status
+
+/proc/self/task/12188/fd:
+0  1  2  3  4
+
+/proc/self/task/12188/fdinfo:
+0  1  2  3  4
+
+/proc/sys:
+debug   dev     fs      kernel  net     vm
+
+/proc/sys/debug:
+
+/proc/sys/dev:
+
+/proc/sys/fs:
+dentry-state      file-nr           inode-state       leases-enable     overflowgid       pipe-max-size
+file-max          inode-nr          lease-break-time  nr_open           overflowuid       suid_dumpable
+
+/proc/sys/kernel:
+auto_msgmni             hostname                osrelease               print-fatal-signals     sched_child_runs_first  tainted
+blk_iopoll              max_lock_depth          ostype                  printk                  sched_compat_yield      threads-max
+cad_pid                 modprobe                overflowgid             printk_delay            sched_rt_period_us      version
+core_pattern            modules_disabled        overflowuid             printk_ratelimit        sched_rt_runtime_us
+core_pipe_limit         msgmax                  panic                   printk_ratelimit_burst  sem
+core_uses_pid           msgmnb                  panic_on_oops           pty                     shmall
+ctrl-alt-del            msgmni                  pid_max                 random                  shmmax
+domainname              ngroups_max             poweroff_cmd            randomize_va_space      shmmni
+
+/proc/sys/kernel/pty:
+max  nr
+
+/proc/sys/kernel/random:
+boot_id                 entropy_avail           poolsize                read_wakeup_threshold   uuid                    write_wakeup_threshold
+
+/proc/sys/net:
+core              ipv4              netfilter         nf_conntrack_max  unix
+
+/proc/sys/net/core:
+dev_weight              netdev_budget           optmem_max              somaxconn               wmem_max
+message_burst           netdev_max_backlog      rmem_default            warnings
+message_cost            netdev_tstamp_prequeue  rmem_max                wmem_default
+
+/proc/sys/net/ipv4:
+conf                               ipfrag_high_thresh                 tcp_fin_timeout                    tcp_rmem
+icmp_echo_ignore_all               ipfrag_low_thresh                  tcp_frto                           tcp_sack
+icmp_echo_ignore_broadcasts        ipfrag_max_dist                    tcp_frto_response                  tcp_slow_start_after_idle
+icmp_errors_use_inbound_ifaddr     ipfrag_secret_interval             tcp_keepalive_intvl                tcp_stdurg
+icmp_ignore_bogus_error_responses  ipfrag_time                        tcp_keepalive_probes               tcp_syn_retries
+icmp_ratelimit                     neigh                              tcp_keepalive_time                 tcp_synack_retries
+icmp_ratemask                      netfilter                          tcp_low_latency                    tcp_thin_dupack
+igmp_max_memberships               route                              tcp_max_orphans                    tcp_thin_linear_timeouts
+igmp_max_msf                       rt_cache_rebuild_count             tcp_max_ssthresh                   tcp_timestamps
+inet_peer_gc_maxtime               tcp_abc                            tcp_max_syn_backlog                tcp_tso_win_divisor
+inet_peer_gc_mintime               tcp_abort_on_overflow              tcp_max_tw_buckets                 tcp_tw_recycle
+inet_peer_maxttl                   tcp_adv_win_scale                  tcp_mem                            tcp_tw_reuse
+inet_peer_minttl                   tcp_allowed_congestion_control     tcp_moderate_rcvbuf                tcp_window_scaling
+inet_peer_threshold                tcp_app_win                        tcp_mtu_probing                    tcp_wmem
+ip_default_ttl                     tcp_available_congestion_control   tcp_no_metrics_save                tcp_workaround_signed_windows
+ip_dynaddr                         tcp_base_mss                       tcp_orphan_retries                 udp_mem
+ip_forward                         tcp_congestion_control             tcp_reordering                     udp_rmem_min
+ip_local_port_range                tcp_cookie_size                    tcp_retrans_collapse               udp_wmem_min
+ip_local_reserved_ports            tcp_dsack                          tcp_retries1
+ip_no_pmtu_disc                    tcp_ecn                            tcp_retries2
+ip_nonlocal_bind                   tcp_fack                           tcp_rfc1337
+
+/proc/sys/net/ipv4/conf:
+all      apclii0  default  eth2.1   lo       ra1      ra3      rai0     rai2     rai4     wds0     wds2     wdsi0    wdsi2
+apcli0   br0      eth2     eth2.2   ra0      ra2      ra4      rai1     rai3     rai5     wds1     wds3     wdsi1    wdsi3
+
+/proc/sys/net/ipv4/conf/all:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/apcli0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/apclii0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/br0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/default:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/eth2:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/eth2.1:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/eth2.2:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/lo:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/ra0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/ra1:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/ra2:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/ra3:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/ra4:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/rai0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/rai1:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/rai2:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/rai3:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/rai4:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/rai5:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wds0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wds1:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wds2:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wds3:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wdsi0:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wdsi1:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wdsi2:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/conf/wdsi3:
+accept_local         arp_filter           disable_xfrm         medium_id            secure_redirects
+accept_redirects     arp_ignore           force_igmp_version   promote_secondaries  send_redirects
+accept_source_route  arp_notify           forwarding           proxy_arp            shared_media
+arp_accept           bootp_relay          log_martians         proxy_arp_pvlan      src_valid_mark
+arp_announce         disable_policy       mc_forwarding        rp_filter            tag
+
+/proc/sys/net/ipv4/neigh:
+apcli0   br0      eth2     eth2.2   ra0      ra2      ra4      rai1     rai3     rai5     wds1     wds3     wdsi1    wdsi3
+apclii0  default  eth2.1   lo       ra1      ra3      rai0     rai2     rai4     wds0     wds2     wdsi0    wdsi2
+
+/proc/sys/net/ipv4/neigh/apcli0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/apclii0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/br0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/default:
+anycast_delay           base_reachable_time_ms  gc_stale_time           gc_thresh3              proxy_delay             retrans_time_ms
+app_solicit             delay_first_probe_time  gc_thresh1              locktime                proxy_qlen              ucast_solicit
+base_reachable_time     gc_interval             gc_thresh2              mcast_solicit           retrans_time            unres_qlen
+
+/proc/sys/net/ipv4/neigh/eth2:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/eth2.1:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/eth2.2:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/lo:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/ra0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/ra1:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/ra2:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/ra3:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/ra4:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/rai0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/rai1:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/rai2:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/rai3:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/rai4:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/rai5:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wds0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wds1:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wds2:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wds3:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wdsi0:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wdsi1:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wdsi2:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/neigh/wdsi3:
+anycast_delay           base_reachable_time_ms  locktime                proxy_qlen              ucast_solicit
+app_solicit             delay_first_probe_time  mcast_solicit           retrans_time            unres_qlen
+base_reachable_time     gc_stale_time           proxy_delay             retrans_time_ms
+
+/proc/sys/net/ipv4/netfilter:
+ip_conntrack_buckets                  ip_conntrack_tcp_loose                ip_conntrack_tcp_timeout_syn_recv
+ip_conntrack_checksum                 ip_conntrack_tcp_max_retrans          ip_conntrack_tcp_timeout_syn_sent
+ip_conntrack_count                    ip_conntrack_tcp_timeout_close        ip_conntrack_tcp_timeout_syn_sent2
+ip_conntrack_generic_timeout          ip_conntrack_tcp_timeout_close_wait   ip_conntrack_tcp_timeout_time_wait
+ip_conntrack_icmp_timeout             ip_conntrack_tcp_timeout_established  ip_conntrack_udp_timeout
+ip_conntrack_log_invalid              ip_conntrack_tcp_timeout_fin_wait     ip_conntrack_udp_timeout_stream
+ip_conntrack_max                      ip_conntrack_tcp_timeout_last_ack
+ip_conntrack_tcp_be_liberal           ip_conntrack_tcp_timeout_max_retrans
+
+/proc/sys/net/ipv4/route:
+error_burst         gc_elasticity       gc_min_interval_ms  max_size            mtu_expires         redirect_silence
+error_cost          gc_interval         gc_thresh           min_adv_mss         redirect_load
+flush               gc_min_interval     gc_timeout          min_pmtu            redirect_number
+
+/proc/sys/net/netfilter:
+nf_conntrack_acct                        nf_conntrack_log_invalid                 nf_conntrack_tcp_timeout_last_ack
+nf_conntrack_buckets                     nf_conntrack_max                         nf_conntrack_tcp_timeout_max_retrans
+nf_conntrack_checksum                    nf_conntrack_tcp_be_liberal              nf_conntrack_tcp_timeout_syn_recv
+nf_conntrack_count                       nf_conntrack_tcp_loose                   nf_conntrack_tcp_timeout_syn_sent
+nf_conntrack_events                      nf_conntrack_tcp_max_retrans             nf_conntrack_tcp_timeout_time_wait
+nf_conntrack_events_retry_timeout        nf_conntrack_tcp_timeout_close           nf_conntrack_tcp_timeout_unacknowledged
+nf_conntrack_expect_max                  nf_conntrack_tcp_timeout_close_wait      nf_conntrack_udp_timeout
+nf_conntrack_generic_timeout             nf_conntrack_tcp_timeout_established     nf_conntrack_udp_timeout_stream
+nf_conntrack_icmp_timeout                nf_conntrack_tcp_timeout_fin_wait        nf_log
+
+/proc/sys/net/netfilter/nf_log:
+0   1   10  11  12  2   3   4   5   6   7   8   9
+
+/proc/sys/net/unix:
+max_dgram_qlen
+
+/proc/sys/vm:
+block_dump                 dirty_ratio                lowmem_reserve_ratio       oom_dump_tasks             panic_on_oom
+dirty_background_bytes     dirty_writeback_centisecs  max_map_count              oom_kill_allocating_task   percpu_pagelist_fraction
+dirty_background_ratio     drop_caches                min_free_kbytes            overcommit_memory          scan_unevictable_pages
+dirty_bytes                laptop_mode                mmap_min_addr              overcommit_ratio           swappiness
+dirty_expire_centisecs     legacy_va_layout           nr_pdflush_threads         page-cluster               vfs_cache_pressure
+
+/proc/sysvipc:
+msg  sem  shm
+
+/proc/tty:
+driver   drivers  ldisc    ldiscs
+
+/proc/tty/driver:
+serial
+
+/proc/tty/ldisc:
 ```
