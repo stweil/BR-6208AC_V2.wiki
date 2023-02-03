@@ -1109,4 +1109,16 @@ driver   drivers  ldisc    ldiscs
 serial
 
 /proc/tty/ldisc:
+# cat /proc/iomem 
+00000000-03ffffff : System RAM
+  00000000-0021ec77 : Kernel code
+  0021ec78-0027ae1f : Kernel data
+20000000-2fffffff : PCI MEM1
+  20000000-201fffff : PCI Bus 0000:01
+    20000000-200fffff : 0000:01:00.0
+      20000000-200fffff : 0000:01:00.0
+    20100000-201fffff : 0000:01:00.1
+  20200000-2020ffff : 0000:00:00.0
+# cat /proc/ioports 
+10160000-1016ffff : PCI I/O1
 ```
