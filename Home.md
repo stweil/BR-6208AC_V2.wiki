@@ -48,7 +48,7 @@ dnf groupinstall -y "Development tools"
 # Install packages required for build.
 dnf install -y gcc-c++ ncurses-devel flex zlib-devel byacc bison cmake sharutils lzma lzma-devel xz-devel rcs gperf
 # Install additional packages required for build.
-dnf install -y automake procps time bzip2 net-tools
+dnf install -y automake bzip2 hostname net-tools perl-Pod-Html procps time which
 # Install package required for execution of 32-bit code.
 dnf install -y glibc.i686
 # Downgrade make package. TODO: Is this really needed?
